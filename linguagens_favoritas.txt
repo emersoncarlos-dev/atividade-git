@@ -1,0 +1,5 @@
+Minha abordagem de desenvolvimento prioriza a escolha de ferramentas que oferecem o melhor equilíbrio entre eficiência arquitetural, escalabilidade e velocidade de entrega. Atualmente, meu foco central está no ecossistema de JavaScript e TypeScript, que utilizo para criar aplicações modernas, integradas e de alta performance.
+
+React (Frontend): Minha preferência para interfaces de usuário, devido ao seu ecossistema vasto, capacidade de reutilização de componentes.
+
+Minha filosofia é que a linguagem ou o framework são meios para atingir um fim: entregar soluções de alto impacto com baixo custo operacional. Por isso, estou sempre buscando o que há de mais eficiente dentro deste ecossistema para otimizar a arquitetura e o resultado final de cada projeto que desenvolvo.
